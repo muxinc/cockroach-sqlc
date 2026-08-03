@@ -6,14 +6,14 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/sqlc-dev/sqlc/internal/debug"
-	"github.com/sqlc-dev/sqlc/internal/metadata"
-	"github.com/sqlc-dev/sqlc/internal/opts"
-	"github.com/sqlc-dev/sqlc/internal/source"
-	"github.com/sqlc-dev/sqlc/internal/sql/ast"
-	"github.com/sqlc-dev/sqlc/internal/sql/astutils"
-	"github.com/sqlc-dev/sqlc/internal/sql/validate"
-	"github.com/sqlc-dev/sqlc/internal/sqlcdebug"
+	"github.com/muxinc/cockroach-sqlc/internal/debug"
+	"github.com/muxinc/cockroach-sqlc/internal/metadata"
+	"github.com/muxinc/cockroach-sqlc/internal/opts"
+	"github.com/muxinc/cockroach-sqlc/internal/source"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/astutils"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/validate"
+	"github.com/muxinc/cockroach-sqlc/internal/sqlcdebug"
 )
 
 var debugDumpAST = sqlcdebug.New("dumpast")

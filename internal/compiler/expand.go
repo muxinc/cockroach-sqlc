@@ -5,10 +5,10 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/sqlc-dev/sqlc/internal/config"
-	"github.com/sqlc-dev/sqlc/internal/source"
-	"github.com/sqlc-dev/sqlc/internal/sql/ast"
-	"github.com/sqlc-dev/sqlc/internal/sql/astutils"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/source"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/astutils"
 )
 
 func (c *Compiler) expand(qc *QueryCatalog, raw *ast.RawStmt) ([]source.Edit, error) {
@@ -57,7 +57,7 @@ func (c *Compiler) quoteIdent(ident string) string {
 	// underscores, digits (0-9), or dollar signs ($).
 	//
 	// https://www.postgresql.org/docs/current/sql-syntax-lexical.html#SQL-SYNTAX-IDENTIFIERS
-	if c.conf.Engine == config.EnginePostgreSQL {
+	if c.conf.Engine == config.EnginePostgreSQL || c.conf.Engine == config.EngineCockroachDB {
 		// camelCase means the column is also camelCase
 		if strings.ToLower(ident) != ident {
 			return c.quote(ident)

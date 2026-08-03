@@ -9,14 +9,14 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/sqlc-dev/sqlc/internal/migrations"
-	"github.com/sqlc-dev/sqlc/internal/multierr"
-	"github.com/sqlc-dev/sqlc/internal/opts"
-	"github.com/sqlc-dev/sqlc/internal/rpc"
-	"github.com/sqlc-dev/sqlc/internal/source"
-	"github.com/sqlc-dev/sqlc/internal/sql/ast"
-	"github.com/sqlc-dev/sqlc/internal/sql/sqlerr"
-	"github.com/sqlc-dev/sqlc/internal/sql/sqlpath"
+	"github.com/muxinc/cockroach-sqlc/internal/migrations"
+	"github.com/muxinc/cockroach-sqlc/internal/multierr"
+	"github.com/muxinc/cockroach-sqlc/internal/opts"
+	"github.com/muxinc/cockroach-sqlc/internal/rpc"
+	"github.com/muxinc/cockroach-sqlc/internal/source"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/sqlerr"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/sqlpath"
 )
 
 // TODO: Rename this interface Engine

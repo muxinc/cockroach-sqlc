@@ -3,8 +3,8 @@
 package postgresql
 
 import (
-	"github.com/sqlc-dev/sqlc/internal/engine/postgresql/contrib"
-	"github.com/sqlc-dev/sqlc/internal/sql/catalog"
+	"github.com/muxinc/cockroach-sqlc/internal/engine/postgresql/contrib"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/catalog"
 )
 
 func loadExtension(name string) *catalog.Schema {

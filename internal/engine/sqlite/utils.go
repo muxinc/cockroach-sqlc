@@ -1,8 +1,8 @@
 package sqlite
 
 import (
-	"github.com/sqlc-dev/sqlc/internal/engine/sqlite/parser"
-	"github.com/sqlc-dev/sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/engine/sqlite/parser"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
 )
 
 type tableNamer interface {

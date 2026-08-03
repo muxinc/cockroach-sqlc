@@ -11,9 +11,9 @@ import (
 	"github.com/jackc/pgx/v5"
 	"golang.org/x/sync/singleflight"
 
-	"github.com/sqlc-dev/sqlc/internal/config"
-	"github.com/sqlc-dev/sqlc/internal/pgx/poolcache"
-	"github.com/sqlc-dev/sqlc/internal/shfmt"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/pgx/poolcache"
+	"github.com/muxinc/cockroach-sqlc/internal/shfmt"
 )
 
 type CreateDatabaseRequest struct {
@@ -61,6 +61,8 @@ func (m *ManagedClient) CreateDatabase(ctx context.Context, req *CreateDatabaseR
 		// pass
 	case config.EnginePostgreSQL:
 		// pass
+	case config.EngineCockroachDB:
+		// CockroachDB is PostgreSQL wire-compatible; the pgx-based path below works as-is.
 	default:
 		return nil, fmt.Errorf("unsupported engine: %s", engine)
 	}

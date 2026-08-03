@@ -8,10 +8,10 @@ import (
 	"time"
 
 	"github.com/spf13/cobra"
-	"github.com/sqlc-dev/sqlc/internal/config"
-	"github.com/sqlc-dev/sqlc/internal/dbmanager"
-	"github.com/sqlc-dev/sqlc/internal/migrations"
-	"github.com/sqlc-dev/sqlc/internal/sql/sqlpath"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/dbmanager"
+	"github.com/muxinc/cockroach-sqlc/internal/migrations"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/sqlpath"
 )
 
 var createDBCmd = &cobra.Command{
@@ -70,6 +70,8 @@ func CreateDB(ctx context.Context, dir, filename, querySetName string, o *Option
 		// pass
 	case config.EnginePostgreSQL:
 		// pass
+	case config.EngineCockroachDB:
+		// pass (PostgreSQL wire-compatible)
 	default:
 		return fmt.Errorf("createdb does not support the %s engine", queryset.Engine)
 	}

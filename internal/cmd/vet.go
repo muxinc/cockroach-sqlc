@@ -6,7 +6,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	"github.com/sqlc-dev/sqlc/internal/constants"
+	"github.com/muxinc/cockroach-sqlc/internal/constants"
 	"io"
 	"log"
 	"os"
@@ -24,17 +24,17 @@ import (
 	"github.com/spf13/cobra"
 	"google.golang.org/protobuf/encoding/protojson"
 
-	"github.com/sqlc-dev/sqlc/internal/config"
-	"github.com/sqlc-dev/sqlc/internal/dbmanager"
-	"github.com/sqlc-dev/sqlc/internal/debug"
-	"github.com/sqlc-dev/sqlc/internal/migrations"
-	"github.com/sqlc-dev/sqlc/internal/opts"
-	"github.com/sqlc-dev/sqlc/internal/plugin"
-	"github.com/sqlc-dev/sqlc/internal/quickdb"
-	"github.com/sqlc-dev/sqlc/internal/shfmt"
-	"github.com/sqlc-dev/sqlc/internal/sql/sqlpath"
-	"github.com/sqlc-dev/sqlc/internal/sqlcdebug"
-	"github.com/sqlc-dev/sqlc/internal/vet"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/dbmanager"
+	"github.com/muxinc/cockroach-sqlc/internal/debug"
+	"github.com/muxinc/cockroach-sqlc/internal/migrations"
+	"github.com/muxinc/cockroach-sqlc/internal/opts"
+	"github.com/muxinc/cockroach-sqlc/internal/plugin"
+	"github.com/muxinc/cockroach-sqlc/internal/quickdb"
+	"github.com/muxinc/cockroach-sqlc/internal/shfmt"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/sqlpath"
+	"github.com/muxinc/cockroach-sqlc/internal/sqlcdebug"
+	"github.com/muxinc/cockroach-sqlc/internal/vet"
 )
 
 var (
@@ -511,7 +511,7 @@ func (c *checker) checkSQL(ctx context.Context, s config.SQL) error {
 		}()
 
 		switch s.Engine {
-		case config.EnginePostgreSQL:
+		case config.EnginePostgreSQL, config.EngineCockroachDB:
 			conn, err := pgx.Connect(ctx, dburl)
 			if err != nil {
 				return fmt.Errorf("database: connection error: %s", err)
