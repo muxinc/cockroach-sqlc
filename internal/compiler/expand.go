@@ -138,6 +138,11 @@ func (c *Compiler) expandStmt(qc *QueryCatalog, raw *ast.RawStmt, node ast.Node)
 			tableName := c.quoteIdent(t.Rel.Name)
 			scopeName := c.quoteIdent(scope)
 			for _, column := range t.Columns {
+				// Hidden (NOT VISIBLE) columns are omitted from star expansion,
+				// matching CockroachDB, which excludes them from `SELECT *`.
+				if column.IsHidden {
+					continue
+				}
 				cname := column.Name
 				if res.Name != nil {
 					cname = *res.Name

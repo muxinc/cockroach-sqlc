@@ -29,6 +29,7 @@ type Column struct {
 	Length       *int
 	IsNamedParam bool
 	IsFuncCall   bool
+	IsHidden     bool
 
 	// XXX: Figure out what PostgreSQL calls `foo.id`
 	Scope      string

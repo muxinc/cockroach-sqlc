@@ -273,6 +273,12 @@ func (c *Compiler) outputColumns(qc *QueryCatalog, node ast.Node) ([]*Column, er
 						continue
 					}
 					for _, c := range t.Columns {
+						// Hidden (NOT VISIBLE) columns are excluded from a star
+						// expansion's output columns, matching CockroachDB and the
+						// SQL text produced in expand().
+						if c.IsHidden {
+							continue
+						}
 						cname := c.Name
 						if res.Name != nil {
 							cname = *res.Name
