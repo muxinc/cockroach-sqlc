@@ -14,19 +14,19 @@ import (
 
 	"google.golang.org/grpc"
 
-	"github.com/rlpeck/crdb-sqlc/internal/codegen/golang"
-	genjson "github.com/rlpeck/crdb-sqlc/internal/codegen/json"
-	"github.com/rlpeck/crdb-sqlc/internal/compiler"
-	"github.com/rlpeck/crdb-sqlc/internal/config"
-	"github.com/rlpeck/crdb-sqlc/internal/config/convert"
-	"github.com/rlpeck/crdb-sqlc/internal/debug"
-	"github.com/rlpeck/crdb-sqlc/internal/ext"
-	"github.com/rlpeck/crdb-sqlc/internal/ext/process"
-	"github.com/rlpeck/crdb-sqlc/internal/ext/wasm"
-	"github.com/rlpeck/crdb-sqlc/internal/multierr"
-	"github.com/rlpeck/crdb-sqlc/internal/opts"
-	"github.com/rlpeck/crdb-sqlc/internal/plugin"
-	"github.com/rlpeck/crdb-sqlc/internal/sqlcdebug"
+	"github.com/muxinc/cockroach-sqlc/internal/codegen/golang"
+	genjson "github.com/muxinc/cockroach-sqlc/internal/codegen/json"
+	"github.com/muxinc/cockroach-sqlc/internal/compiler"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/config/convert"
+	"github.com/muxinc/cockroach-sqlc/internal/debug"
+	"github.com/muxinc/cockroach-sqlc/internal/ext"
+	"github.com/muxinc/cockroach-sqlc/internal/ext/process"
+	"github.com/muxinc/cockroach-sqlc/internal/ext/wasm"
+	"github.com/muxinc/cockroach-sqlc/internal/multierr"
+	"github.com/muxinc/cockroach-sqlc/internal/opts"
+	"github.com/muxinc/cockroach-sqlc/internal/plugin"
+	"github.com/muxinc/cockroach-sqlc/internal/sqlcdebug"
 )
 
 var debugDumpCatalog = sqlcdebug.New("dumpcatalog")

@@ -11,7 +11,7 @@ import (
 const devVersion = "v1.31.1"
 
 // Version is the running version. When the binary was installed from a clean
-// module release (`go install github.com/rlpeck/crdb-sqlc/...@vX.Y.Z`), it is
+// module release (`go install github.com/muxinc/cockroach-sqlc/...@vX.Y.Z`), it is
 // that module version so `crdb-sqlc version` and generated files reflect the
 // installed release; otherwise it falls back to devVersion.
 var Version = readVersion()

@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sqltest"
+	"github.com/muxinc/cockroach-sqlc/internal/sqltest"
 )
 
 // TODO: Enum is not yet supported

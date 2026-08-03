@@ -1,7 +1,7 @@
 package catalog
 
 import (
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
 )
 
 // Catalog describes a database instance consisting of metadata in which database objects are defined

@@ -6,7 +6,7 @@ import (
 	"os"
 	"runtime/trace"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sqlcdebug"
+	"github.com/muxinc/cockroach-sqlc/internal/sqlcdebug"
 )
 
 var debugTrace = sqlcdebug.New("trace")

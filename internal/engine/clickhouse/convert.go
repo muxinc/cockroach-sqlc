@@ -6,7 +6,7 @@ import (
 
 	chast "github.com/sqlc-dev/doubleclick/ast"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
 )
 
 type cc struct {

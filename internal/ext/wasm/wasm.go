@@ -24,9 +24,9 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/reflect/protoreflect"
 
-	"github.com/rlpeck/crdb-sqlc/internal/cache"
-	"github.com/rlpeck/crdb-sqlc/internal/info"
-	"github.com/rlpeck/crdb-sqlc/internal/plugin"
+	"github.com/muxinc/cockroach-sqlc/internal/cache"
+	"github.com/muxinc/cockroach-sqlc/internal/info"
+	"github.com/muxinc/cockroach-sqlc/internal/plugin"
 )
 
 var flight singleflight.Group
@@ -167,7 +167,7 @@ func (r *Runner) loadAndCompileWASM(ctx context.Context, cache string, expected 
 // removePGCatalog removes the pg_catalog schema from the request. There is a
 // mysterious (reason unknown) bug with wasm plugins when a large amount of
 // tables (like there are in the catalog) are sent.
-// @see https://github.com/rlpeck/crdb-sqlc/pull/1748
+// @see https://github.com/muxinc/cockroach-sqlc/pull/1748
 func removePGCatalog(req *plugin.GenerateRequest) {
 	if req.Catalog == nil || req.Catalog.Schemas == nil {
 		return

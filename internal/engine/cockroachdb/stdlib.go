@@ -1,8 +1,8 @@
 package cockroachdb
 
 import (
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/catalog"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/catalog"
 )
 
 func typeName(name string) *ast.TypeName { return &ast.TypeName{Name: name} }

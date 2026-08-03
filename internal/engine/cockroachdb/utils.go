@@ -4,8 +4,8 @@ import (
 	"log"
 	"strings"
 
-	"github.com/rlpeck/crdb-sqlc/internal/debug"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/debug"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
 )
 
 func todo(prefix string, n interface{}) *ast.TODO {

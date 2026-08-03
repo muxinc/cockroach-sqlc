@@ -8,7 +8,7 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	"github.com/rlpeck/crdb-sqlc/internal/plugin"
+	"github.com/muxinc/cockroach-sqlc/internal/plugin"
 )
 
 type Handler interface {

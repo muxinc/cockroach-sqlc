@@ -8,7 +8,7 @@
 //	import (
 //	    "os"
 //
-//	    sqlc "github.com/rlpeck/crdb-sqlc/pkg/cli"
+//	    sqlc "github.com/muxinc/cockroach-sqlc/pkg/cli"
 //	)
 //
 //	func main() {
@@ -19,7 +19,7 @@ package cli
 import (
 	"os"
 
-	"github.com/rlpeck/crdb-sqlc/internal/cmd"
+	"github.com/muxinc/cockroach-sqlc/internal/cmd"
 )
 
 // Run the sqlc CLI. It takes an array of command-line arguments

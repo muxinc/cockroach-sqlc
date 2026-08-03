@@ -48,8 +48,8 @@ const catalogTmpl = `
 package {{.Pkg}}
 
 import (
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/catalog"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/catalog"
 )
 
 var funcs{{.GenFnName}} = []*catalog.Function {
@@ -119,8 +119,8 @@ const loaderFuncTmpl = `
 package postgresql
 
 import (
-	"github.com/rlpeck/crdb-sqlc/internal/engine/postgresql/contrib"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/catalog"
+	"github.com/muxinc/cockroach-sqlc/internal/engine/postgresql/contrib"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/catalog"
 )
 
 func loadExtension(name string) *catalog.Schema {

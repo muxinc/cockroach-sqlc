@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sqltest"
+	"github.com/muxinc/cockroach-sqlc/internal/sqltest"
 
 	"github.com/google/go-cmp/cmp"
 )

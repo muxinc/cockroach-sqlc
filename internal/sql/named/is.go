@@ -1,8 +1,8 @@
 package named
 
 import (
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/astutils"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/astutils"
 )
 
 // IsParamFunc fulfills the astutils.Search

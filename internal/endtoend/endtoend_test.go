@@ -14,12 +14,12 @@ import (
 	"github.com/google/go-cmp/cmp"
 	"github.com/google/go-cmp/cmp/cmpopts"
 
-	"github.com/rlpeck/crdb-sqlc/internal/cmd"
-	"github.com/rlpeck/crdb-sqlc/internal/config"
-	"github.com/rlpeck/crdb-sqlc/internal/opts"
-	"github.com/rlpeck/crdb-sqlc/internal/sqlcdebug"
-	"github.com/rlpeck/crdb-sqlc/internal/sqltest/docker"
-	"github.com/rlpeck/crdb-sqlc/internal/sqltest/native"
+	"github.com/muxinc/cockroach-sqlc/internal/cmd"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/opts"
+	"github.com/muxinc/cockroach-sqlc/internal/sqlcdebug"
+	"github.com/muxinc/cockroach-sqlc/internal/sqltest/docker"
+	"github.com/muxinc/cockroach-sqlc/internal/sqltest/native"
 )
 
 // withSQLCDEBUG installs the given SQLCDEBUG-formatted string for the

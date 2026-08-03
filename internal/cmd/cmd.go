@@ -17,11 +17,11 @@ import (
 	"github.com/spf13/pflag"
 	"gopkg.in/yaml.v3"
 
-	"github.com/rlpeck/crdb-sqlc/internal/config"
-	"github.com/rlpeck/crdb-sqlc/internal/info"
-	"github.com/rlpeck/crdb-sqlc/internal/opts"
-	"github.com/rlpeck/crdb-sqlc/internal/sqlcdebug"
-	"github.com/rlpeck/crdb-sqlc/internal/tracer"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/info"
+	"github.com/muxinc/cockroach-sqlc/internal/opts"
+	"github.com/muxinc/cockroach-sqlc/internal/sqlcdebug"
+	"github.com/muxinc/cockroach-sqlc/internal/tracer"
 )
 
 var debugProcessPlugins = sqlcdebug.New("processplugins")

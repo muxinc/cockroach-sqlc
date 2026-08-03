@@ -3,8 +3,8 @@ package compiler
 import (
 	"strings"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/astutils"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/astutils"
 )
 
 func arrayDims(n *ast.TypeName) int {

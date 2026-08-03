@@ -6,14 +6,14 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/rlpeck/crdb-sqlc/internal/debug"
-	"github.com/rlpeck/crdb-sqlc/internal/metadata"
-	"github.com/rlpeck/crdb-sqlc/internal/opts"
-	"github.com/rlpeck/crdb-sqlc/internal/source"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/astutils"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/validate"
-	"github.com/rlpeck/crdb-sqlc/internal/sqlcdebug"
+	"github.com/muxinc/cockroach-sqlc/internal/debug"
+	"github.com/muxinc/cockroach-sqlc/internal/metadata"
+	"github.com/muxinc/cockroach-sqlc/internal/opts"
+	"github.com/muxinc/cockroach-sqlc/internal/source"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/astutils"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/validate"
+	"github.com/muxinc/cockroach-sqlc/internal/sqlcdebug"
 )
 
 var debugDumpAST = sqlcdebug.New("dumpast")

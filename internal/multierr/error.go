@@ -3,8 +3,8 @@ package multierr
 import (
 	"fmt"
 
-	"github.com/rlpeck/crdb-sqlc/internal/source"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/sqlerr"
+	"github.com/muxinc/cockroach-sqlc/internal/source"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/sqlerr"
 )
 
 type FileError struct {

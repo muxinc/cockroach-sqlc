@@ -1,9 +1,9 @@
 package compiler
 
 import (
-	"github.com/rlpeck/crdb-sqlc/internal/metadata"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/catalog"
+	"github.com/muxinc/cockroach-sqlc/internal/metadata"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/catalog"
 )
 
 type Function struct {

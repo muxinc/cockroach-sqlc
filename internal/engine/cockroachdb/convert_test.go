@@ -4,9 +4,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/astutils"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/named"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/astutils"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/named"
 )
 
 func parseOne(t *testing.T, sql string) *ast.RawStmt {

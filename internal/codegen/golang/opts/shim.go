@@ -3,7 +3,7 @@ package opts
 import (
 	"strings"
 
-	"github.com/rlpeck/crdb-sqlc/internal/plugin"
+	"github.com/muxinc/cockroach-sqlc/internal/plugin"
 )
 
 // The ShimOverride struct exists to bridge the gap between the Override struct

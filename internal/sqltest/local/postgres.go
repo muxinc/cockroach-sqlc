@@ -12,11 +12,11 @@ import (
 	"github.com/jackc/pgx/v5"
 	"golang.org/x/sync/singleflight"
 
-	migrate "github.com/rlpeck/crdb-sqlc/internal/migrations"
-	"github.com/rlpeck/crdb-sqlc/internal/pgx/poolcache"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/sqlpath"
-	"github.com/rlpeck/crdb-sqlc/internal/sqltest/docker"
-	"github.com/rlpeck/crdb-sqlc/internal/sqltest/native"
+	migrate "github.com/muxinc/cockroach-sqlc/internal/migrations"
+	"github.com/muxinc/cockroach-sqlc/internal/pgx/poolcache"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/sqlpath"
+	"github.com/muxinc/cockroach-sqlc/internal/sqltest/docker"
+	"github.com/muxinc/cockroach-sqlc/internal/sqltest/native"
 )
 
 var flight singleflight.Group

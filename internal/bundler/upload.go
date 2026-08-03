@@ -10,11 +10,11 @@ import (
 
 	"google.golang.org/protobuf/proto"
 
-	"github.com/rlpeck/crdb-sqlc/internal/config"
-	"github.com/rlpeck/crdb-sqlc/internal/info"
-	"github.com/rlpeck/crdb-sqlc/internal/plugin"
-	"github.com/rlpeck/crdb-sqlc/internal/quickdb"
-	pb "github.com/rlpeck/crdb-sqlc/internal/quickdb/v1"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/info"
+	"github.com/muxinc/cockroach-sqlc/internal/plugin"
+	"github.com/muxinc/cockroach-sqlc/internal/quickdb"
+	pb "github.com/muxinc/cockroach-sqlc/internal/quickdb/v1"
 )
 
 var ErrNoProject = errors.New(`project uploads require a cloud project

@@ -1,6 +1,6 @@
 package astutils
 
-import "github.com/rlpeck/crdb-sqlc/internal/sql/ast"
+import "github.com/muxinc/cockroach-sqlc/internal/sql/ast"
 
 type nodeSearch struct {
 	list  *ast.List

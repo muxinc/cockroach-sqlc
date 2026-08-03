@@ -8,7 +8,7 @@ package replica
 import (
 	"context"
 
-	models "github.com/rlpeck/crdb-sqlc/endtoend/output_models_shared/postgresql/model"
+	models "github.com/muxinc/cockroach-sqlc/endtoend/output_models_shared/postgresql/model"
 )
 
 const listAuthors = `-- name: ListAuthors :many

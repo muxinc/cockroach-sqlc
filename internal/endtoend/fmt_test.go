@@ -9,13 +9,13 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rlpeck/crdb-sqlc/internal/config"
-	"github.com/rlpeck/crdb-sqlc/internal/debug"
-	"github.com/rlpeck/crdb-sqlc/internal/engine/dolphin"
-	"github.com/rlpeck/crdb-sqlc/internal/engine/postgresql"
-	"github.com/rlpeck/crdb-sqlc/internal/engine/sqlite"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/format"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/debug"
+	"github.com/muxinc/cockroach-sqlc/internal/engine/dolphin"
+	"github.com/muxinc/cockroach-sqlc/internal/engine/postgresql"
+	"github.com/muxinc/cockroach-sqlc/internal/engine/sqlite"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/format"
 )
 
 // sqlParser is an interface for SQL parsers

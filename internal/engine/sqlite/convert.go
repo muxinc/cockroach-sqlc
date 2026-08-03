@@ -7,9 +7,9 @@ import (
 	"strings"
 
 	"github.com/antlr4-go/antlr/v4"
-	"github.com/rlpeck/crdb-sqlc/internal/debug"
-	"github.com/rlpeck/crdb-sqlc/internal/engine/sqlite/parser"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/debug"
+	"github.com/muxinc/cockroach-sqlc/internal/engine/sqlite/parser"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
 )
 
 type cc struct {

@@ -11,9 +11,9 @@ import (
 
 	"golang.org/x/sync/errgroup"
 
-	"github.com/rlpeck/crdb-sqlc/internal/compiler"
-	"github.com/rlpeck/crdb-sqlc/internal/config"
-	"github.com/rlpeck/crdb-sqlc/internal/opts"
+	"github.com/muxinc/cockroach-sqlc/internal/compiler"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/opts"
 )
 
 type OutputPair struct {

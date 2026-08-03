@@ -3,7 +3,7 @@ package ast
 import (
 	"strconv"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sql/format"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/format"
 )
 
 type Integer struct {

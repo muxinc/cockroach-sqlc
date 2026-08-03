@@ -3,11 +3,11 @@ package validate
 import (
 	"errors"
 
-	"github.com/rlpeck/crdb-sqlc/internal/config"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/astutils"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/catalog"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/sqlerr"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/astutils"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/catalog"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/sqlerr"
 )
 
 type funcCallVisitor struct {

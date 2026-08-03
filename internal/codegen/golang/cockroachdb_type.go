@@ -3,10 +3,10 @@ package golang
 import (
 	"log"
 
-	"github.com/rlpeck/crdb-sqlc/internal/codegen/golang/opts"
-	"github.com/rlpeck/crdb-sqlc/internal/codegen/sdk"
-	"github.com/rlpeck/crdb-sqlc/internal/debug"
-	"github.com/rlpeck/crdb-sqlc/internal/plugin"
+	"github.com/muxinc/cockroach-sqlc/internal/codegen/golang/opts"
+	"github.com/muxinc/cockroach-sqlc/internal/codegen/sdk"
+	"github.com/muxinc/cockroach-sqlc/internal/debug"
+	"github.com/muxinc/cockroach-sqlc/internal/plugin"
 )
 
 // cockroachType maps CockroachDB column types to Go types. CockroachDB is

@@ -8,14 +8,14 @@ import (
 
 	"github.com/ncruces/go-sqlite3"
 
-	core "github.com/rlpeck/crdb-sqlc/internal/analysis"
-	"github.com/rlpeck/crdb-sqlc/internal/config"
-	"github.com/rlpeck/crdb-sqlc/internal/shfmt"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/catalog"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/named"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/sqlerr"
-	"github.com/rlpeck/crdb-sqlc/internal/sqlcdebug"
+	core "github.com/muxinc/cockroach-sqlc/internal/analysis"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/shfmt"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/catalog"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/named"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/sqlerr"
+	"github.com/muxinc/cockroach-sqlc/internal/sqlcdebug"
 )
 
 var debugDatabases = sqlcdebug.New("databases")

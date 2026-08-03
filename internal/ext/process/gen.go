@@ -15,7 +15,7 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/reflect/protoreflect"
 
-	"github.com/rlpeck/crdb-sqlc/internal/info"
+	"github.com/muxinc/cockroach-sqlc/internal/info"
 )
 
 type Runner struct {

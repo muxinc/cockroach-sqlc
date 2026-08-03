@@ -11,9 +11,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/rlpeck/crdb-sqlc/internal/cmd"
-	"github.com/rlpeck/crdb-sqlc/internal/sqltest"
-	"github.com/rlpeck/crdb-sqlc/internal/sqltest/local"
+	"github.com/muxinc/cockroach-sqlc/internal/cmd"
+	"github.com/muxinc/cockroach-sqlc/internal/sqltest"
+	"github.com/muxinc/cockroach-sqlc/internal/sqltest/local"
 )
 
 func findSchema(t *testing.T, path string) (string, bool) {

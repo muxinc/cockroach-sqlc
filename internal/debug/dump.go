@@ -6,7 +6,7 @@ import (
 
 	"github.com/davecgh/go-spew/spew"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sqlcdebug"
+	"github.com/muxinc/cockroach-sqlc/internal/sqlcdebug"
 )
 
 // Active reports whether SQLCDEBUG had any value set at startup. It

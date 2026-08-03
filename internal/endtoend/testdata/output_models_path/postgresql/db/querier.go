@@ -7,7 +7,7 @@ package db
 import (
 	"context"
 
-	models "github.com/rlpeck/crdb-sqlc/endtoend/output_models_path/postgresql/model"
+	models "github.com/muxinc/cockroach-sqlc/endtoend/output_models_path/postgresql/model"
 )
 
 type Querier interface {

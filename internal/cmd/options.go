@@ -3,7 +3,7 @@ package cmd
 import (
 	"io"
 
-	"github.com/rlpeck/crdb-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
 )
 
 type Options struct {

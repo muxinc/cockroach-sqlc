@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"github.com/rlpeck/crdb-sqlc/internal/cmd"
+	"github.com/muxinc/cockroach-sqlc/internal/cmd"
 )
 
 func main() {

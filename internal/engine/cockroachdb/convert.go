@@ -6,7 +6,7 @@ import (
 
 	"github.com/cockroachdb/cockroachdb-parser/pkg/sql/sem/tree"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
 )
 
 // cc converts a cockroachdb-parser tree.Statement into sqlc's PostgreSQL-shaped

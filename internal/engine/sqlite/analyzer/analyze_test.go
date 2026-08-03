@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/rlpeck/crdb-sqlc/internal/config"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
 )
 
 func TestAnalyzer_Analyze(t *testing.T) {

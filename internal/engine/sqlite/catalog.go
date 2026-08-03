@@ -1,6 +1,6 @@
 package sqlite
 
-import "github.com/rlpeck/crdb-sqlc/internal/sql/catalog"
+import "github.com/muxinc/cockroach-sqlc/internal/sql/catalog"
 
 func NewCatalog() *catalog.Catalog {
 	def := "main"

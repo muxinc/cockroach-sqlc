@@ -7,9 +7,9 @@ import (
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials"
 
-	"github.com/rlpeck/crdb-sqlc/internal/config"
-	pb "github.com/rlpeck/crdb-sqlc/internal/quickdb/v1"
-	"github.com/rlpeck/crdb-sqlc/internal/rpc"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	pb "github.com/muxinc/cockroach-sqlc/internal/quickdb/v1"
+	"github.com/muxinc/cockroach-sqlc/internal/rpc"
 )
 
 const defaultHostname = "grpc.sqlc.dev"

@@ -1,7 +1,7 @@
 package compiler
 
 import (
-	"github.com/rlpeck/crdb-sqlc/internal/sql/catalog"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/catalog"
 )
 
 type Result struct {

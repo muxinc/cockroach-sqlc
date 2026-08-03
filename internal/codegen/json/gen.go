@@ -8,7 +8,7 @@ import (
 
 	"google.golang.org/protobuf/encoding/protojson"
 
-	"github.com/rlpeck/crdb-sqlc/internal/plugin"
+	"github.com/muxinc/cockroach-sqlc/internal/plugin"
 )
 
 func parseOptions(req *plugin.GenerateRequest) (*opts, error) {

@@ -5,8 +5,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/rlpeck/crdb-sqlc/internal/codegen/golang/opts"
-	"github.com/rlpeck/crdb-sqlc/internal/metadata"
+	"github.com/muxinc/cockroach-sqlc/internal/codegen/golang/opts"
+	"github.com/muxinc/cockroach-sqlc/internal/metadata"
 )
 
 type fileImports struct {

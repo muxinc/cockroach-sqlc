@@ -8,10 +8,10 @@ import (
 	"time"
 
 	"github.com/spf13/cobra"
-	"github.com/rlpeck/crdb-sqlc/internal/config"
-	"github.com/rlpeck/crdb-sqlc/internal/dbmanager"
-	"github.com/rlpeck/crdb-sqlc/internal/migrations"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/sqlpath"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/dbmanager"
+	"github.com/muxinc/cockroach-sqlc/internal/migrations"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/sqlpath"
 )
 
 var createDBCmd = &cobra.Command{

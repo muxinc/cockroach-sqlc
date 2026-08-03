@@ -9,7 +9,7 @@ import (
 
 	_ "github.com/go-sql-driver/mysql"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sqltest/local"
+	"github.com/muxinc/cockroach-sqlc/internal/sqltest/local"
 )
 
 func TestAuthors(t *testing.T) {

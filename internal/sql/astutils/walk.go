@@ -3,7 +3,7 @@ package astutils
 import (
 	"fmt"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
 )
 
 type Visitor interface {

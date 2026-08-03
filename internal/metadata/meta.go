@@ -3,11 +3,11 @@ package metadata
 import (
 	"bufio"
 	"fmt"
-	"github.com/rlpeck/crdb-sqlc/internal/constants"
+	"github.com/muxinc/cockroach-sqlc/internal/constants"
 	"strings"
 	"unicode"
 
-	"github.com/rlpeck/crdb-sqlc/internal/source"
+	"github.com/muxinc/cockroach-sqlc/internal/source"
 )
 
 type CommentSyntax source.CommentSyntax

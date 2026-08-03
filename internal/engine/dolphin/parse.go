@@ -9,9 +9,9 @@ import (
 
 	"github.com/sqlc-dev/marino/parser"
 
-	"github.com/rlpeck/crdb-sqlc/internal/source"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/sqlerr"
+	"github.com/muxinc/cockroach-sqlc/internal/source"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/sqlerr"
 )
 
 func NewParser() *Parser {

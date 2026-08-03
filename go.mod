@@ -1,4 +1,4 @@
-module github.com/rlpeck/crdb-sqlc
+module github.com/muxinc/cockroach-sqlc
 
 go 1.26.0
 

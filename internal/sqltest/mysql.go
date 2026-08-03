@@ -9,7 +9,7 @@ import (
 
 	_ "github.com/go-sql-driver/mysql"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sql/sqlpath"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/sqlpath"
 )
 
 func MySQL(t *testing.T, migrations []string) (*sql.DB, func()) {

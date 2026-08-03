@@ -35,31 +35,31 @@ func main() {
 		os.MkdirAll(filepath.Dir(newpath), 0755)
 
 		contents = bytes.ReplaceAll(contents,
-			[]byte(`"github.com/rlpeck/crdb-sqlc/internal/codegen/golang/opts"`),
+			[]byte(`"github.com/muxinc/cockroach-sqlc/internal/codegen/golang/opts"`),
 			[]byte(`"github.com/sqlc-dev/sqlc-gen-go/internal/opts"`))
 
 		contents = bytes.ReplaceAll(contents,
-			[]byte(`"github.com/rlpeck/crdb-sqlc/internal/plugin"`),
+			[]byte(`"github.com/muxinc/cockroach-sqlc/internal/plugin"`),
 			[]byte(`"github.com/sqlc-dev/plugin-sdk-go/plugin"`))
 
 		contents = bytes.ReplaceAll(contents,
-			[]byte(`"github.com/rlpeck/crdb-sqlc/internal/codegen/sdk"`),
+			[]byte(`"github.com/muxinc/cockroach-sqlc/internal/codegen/sdk"`),
 			[]byte(`"github.com/sqlc-dev/plugin-sdk-go/sdk"`))
 
 		contents = bytes.ReplaceAll(contents,
-			[]byte(`"github.com/rlpeck/crdb-sqlc/internal/metadata"`),
+			[]byte(`"github.com/muxinc/cockroach-sqlc/internal/metadata"`),
 			[]byte(`"github.com/sqlc-dev/plugin-sdk-go/metadata"`))
 
 		contents = bytes.ReplaceAll(contents,
-			[]byte(`"github.com/rlpeck/crdb-sqlc/internal/pattern"`),
+			[]byte(`"github.com/muxinc/cockroach-sqlc/internal/pattern"`),
 			[]byte(`"github.com/sqlc-dev/plugin-sdk-go/pattern"`))
 
 		contents = bytes.ReplaceAll(contents,
-			[]byte(`"github.com/rlpeck/crdb-sqlc/internal/debug"`),
+			[]byte(`"github.com/muxinc/cockroach-sqlc/internal/debug"`),
 			[]byte(`"github.com/sqlc-dev/sqlc-gen-go/internal/debug"`))
 
 		contents = bytes.ReplaceAll(contents,
-			[]byte(`"github.com/rlpeck/crdb-sqlc/internal/inflection"`),
+			[]byte(`"github.com/muxinc/cockroach-sqlc/internal/inflection"`),
 			[]byte(`"github.com/sqlc-dev/sqlc-gen-go/internal/inflection"`))
 
 		if err := os.WriteFile(newpath, contents, 0644); err != nil {

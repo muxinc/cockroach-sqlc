@@ -10,11 +10,11 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 	"github.com/ncruces/go-sqlite3"
 
-	"github.com/rlpeck/crdb-sqlc/internal/engine/dolphin"
-	"github.com/rlpeck/crdb-sqlc/internal/engine/postgresql"
-	"github.com/rlpeck/crdb-sqlc/internal/engine/sqlite"
-	"github.com/rlpeck/crdb-sqlc/internal/sqltest/docker"
-	"github.com/rlpeck/crdb-sqlc/internal/sqltest/native"
+	"github.com/muxinc/cockroach-sqlc/internal/engine/dolphin"
+	"github.com/muxinc/cockroach-sqlc/internal/engine/postgresql"
+	"github.com/muxinc/cockroach-sqlc/internal/engine/sqlite"
+	"github.com/muxinc/cockroach-sqlc/internal/sqltest/docker"
+	"github.com/muxinc/cockroach-sqlc/internal/sqltest/native"
 )
 
 // PostgreSQLColumnGetter implements ColumnGetter for PostgreSQL using pgxpool.
@@ -49,8 +49,8 @@ func (g *PostgreSQLColumnGetter) GetColumnNames(ctx context.Context, query strin
 // An earlier implementation pulled column metadata straight out of a prepared
 // statement via a forked mysql driver exposing StmtMetadata. That fork
 // required a `replace` directive in go.mod, which broke `go install
-// github.com/rlpeck/crdb-sqlc/cmd/crdb-sqlc@latest` (see
-// https://github.com/rlpeck/crdb-sqlc/issues/4397). Reading columns from sql.Rows
+// github.com/muxinc/cockroach-sqlc/cmd/crdb-sqlc@latest` (see
+// https://github.com/muxinc/cockroach-sqlc/issues/4397). Reading columns from sql.Rows
 // works with the upstream driver and keeps the test covering the same
 // behavior.
 type MySQLColumnGetter struct {

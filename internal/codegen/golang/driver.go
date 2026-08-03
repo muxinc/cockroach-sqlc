@@ -1,6 +1,6 @@
 package golang
 
-import "github.com/rlpeck/crdb-sqlc/internal/codegen/golang/opts"
+import "github.com/muxinc/cockroach-sqlc/internal/codegen/golang/opts"
 
 func parseDriver(sqlPackage string) opts.SQLDriver {
 	switch sqlPackage {

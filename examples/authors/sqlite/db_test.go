@@ -7,7 +7,7 @@ import (
 	"database/sql"
 	"testing"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sqltest"
+	"github.com/muxinc/cockroach-sqlc/internal/sqltest"
 )
 
 func TestAuthors(t *testing.T) {

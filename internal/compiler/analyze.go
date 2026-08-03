@@ -3,13 +3,13 @@ package compiler
 import (
 	"sort"
 
-	analyzer "github.com/rlpeck/crdb-sqlc/internal/analysis"
-	"github.com/rlpeck/crdb-sqlc/internal/config"
-	"github.com/rlpeck/crdb-sqlc/internal/source"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/named"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/rewrite"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/validate"
+	analyzer "github.com/muxinc/cockroach-sqlc/internal/analysis"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/source"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/named"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/rewrite"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/validate"
 )
 
 type analysis struct {

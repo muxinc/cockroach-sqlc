@@ -6,11 +6,11 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/rlpeck/crdb-sqlc/internal/codegen/golang/opts"
-	"github.com/rlpeck/crdb-sqlc/internal/codegen/sdk"
-	"github.com/rlpeck/crdb-sqlc/internal/inflection"
-	"github.com/rlpeck/crdb-sqlc/internal/metadata"
-	"github.com/rlpeck/crdb-sqlc/internal/plugin"
+	"github.com/muxinc/cockroach-sqlc/internal/codegen/golang/opts"
+	"github.com/muxinc/cockroach-sqlc/internal/codegen/sdk"
+	"github.com/muxinc/cockroach-sqlc/internal/inflection"
+	"github.com/muxinc/cockroach-sqlc/internal/metadata"
+	"github.com/muxinc/cockroach-sqlc/internal/plugin"
 )
 
 func buildEnums(req *plugin.GenerateRequest, options *opts.Options) []Enum {

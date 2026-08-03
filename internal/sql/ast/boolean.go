@@ -3,7 +3,7 @@ package ast
 import (
 	"fmt"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sql/format"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/format"
 )
 
 type Boolean struct {

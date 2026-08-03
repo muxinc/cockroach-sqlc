@@ -5,12 +5,12 @@ import (
 	"log/slog"
 	"strconv"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/astutils"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/catalog"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/named"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/rewrite"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/sqlerr"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/astutils"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/catalog"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/named"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/rewrite"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/sqlerr"
 )
 
 func dataType(n *ast.TypeName) string {

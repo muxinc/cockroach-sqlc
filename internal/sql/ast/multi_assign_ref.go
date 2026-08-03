@@ -1,6 +1,6 @@
 package ast
 
-import "github.com/rlpeck/crdb-sqlc/internal/sql/format"
+import "github.com/muxinc/cockroach-sqlc/internal/sql/format"
 
 type MultiAssignRef struct {
 	Source   Node

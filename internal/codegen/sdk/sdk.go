@@ -1,8 +1,8 @@
 package sdk
 
 import (
-	"github.com/rlpeck/crdb-sqlc/internal/pattern"
-	"github.com/rlpeck/crdb-sqlc/internal/plugin"
+	"github.com/muxinc/cockroach-sqlc/internal/pattern"
+	"github.com/muxinc/cockroach-sqlc/internal/plugin"
 )
 
 func DataType(n *plugin.Identifier) string {

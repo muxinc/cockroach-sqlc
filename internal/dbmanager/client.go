@@ -11,9 +11,9 @@ import (
 	"github.com/jackc/pgx/v5"
 	"golang.org/x/sync/singleflight"
 
-	"github.com/rlpeck/crdb-sqlc/internal/config"
-	"github.com/rlpeck/crdb-sqlc/internal/pgx/poolcache"
-	"github.com/rlpeck/crdb-sqlc/internal/shfmt"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/pgx/poolcache"
+	"github.com/muxinc/cockroach-sqlc/internal/shfmt"
 )
 
 type CreateDatabaseRequest struct {

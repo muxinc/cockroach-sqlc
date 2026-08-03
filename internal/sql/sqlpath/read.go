@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/rlpeck/crdb-sqlc/internal/migrations"
+	"github.com/muxinc/cockroach-sqlc/internal/migrations"
 )
 
 // Return a list of SQL files in the listed paths.

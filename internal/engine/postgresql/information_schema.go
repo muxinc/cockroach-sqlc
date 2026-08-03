@@ -3,8 +3,8 @@
 package postgresql
 
 import (
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/catalog"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/catalog"
 )
 
 var funcsgenInformationSchema = []*catalog.Function{}

@@ -8,9 +8,9 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/rlpeck/crdb-sqlc/internal/bundler"
-	"github.com/rlpeck/crdb-sqlc/internal/compiler"
-	"github.com/rlpeck/crdb-sqlc/internal/config"
+	"github.com/muxinc/cockroach-sqlc/internal/bundler"
+	"github.com/muxinc/cockroach-sqlc/internal/compiler"
+	"github.com/muxinc/cockroach-sqlc/internal/config"
 )
 
 func init() {

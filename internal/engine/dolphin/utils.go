@@ -4,7 +4,7 @@ import (
 	pcast "github.com/sqlc-dev/marino/ast"
 	"github.com/sqlc-dev/marino/mysql"
 
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
 )
 
 func parseTableName(n *pcast.TableName) *ast.TableName {

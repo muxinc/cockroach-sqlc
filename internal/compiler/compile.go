@@ -9,14 +9,14 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/rlpeck/crdb-sqlc/internal/migrations"
-	"github.com/rlpeck/crdb-sqlc/internal/multierr"
-	"github.com/rlpeck/crdb-sqlc/internal/opts"
-	"github.com/rlpeck/crdb-sqlc/internal/rpc"
-	"github.com/rlpeck/crdb-sqlc/internal/source"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/sqlerr"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/sqlpath"
+	"github.com/muxinc/cockroach-sqlc/internal/migrations"
+	"github.com/muxinc/cockroach-sqlc/internal/multierr"
+	"github.com/muxinc/cockroach-sqlc/internal/opts"
+	"github.com/muxinc/cockroach-sqlc/internal/rpc"
+	"github.com/muxinc/cockroach-sqlc/internal/source"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/sqlerr"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/sqlpath"
 )
 
 // TODO: Rename this interface Engine

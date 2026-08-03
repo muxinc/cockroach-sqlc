@@ -1,7 +1,7 @@
 package info
 
 import (
-	"github.com/rlpeck/crdb-sqlc/internal/sql/catalog"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/catalog"
 )
 
 // Provide a read-only view into the catalog

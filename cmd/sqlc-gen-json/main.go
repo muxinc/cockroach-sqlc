@@ -7,8 +7,8 @@ import (
 	"io"
 	"os"
 
-	"github.com/rlpeck/crdb-sqlc/internal/codegen/json"
-	"github.com/rlpeck/crdb-sqlc/internal/plugin"
+	"github.com/muxinc/cockroach-sqlc/internal/codegen/json"
+	"github.com/muxinc/cockroach-sqlc/internal/plugin"
 	"google.golang.org/protobuf/proto"
 )
 

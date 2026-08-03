@@ -8,12 +8,12 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/rlpeck/crdb-sqlc/internal/engine/clickhouse"
-	"github.com/rlpeck/crdb-sqlc/internal/engine/cockroachdb"
-	"github.com/rlpeck/crdb-sqlc/internal/engine/dolphin"
-	"github.com/rlpeck/crdb-sqlc/internal/engine/postgresql"
-	"github.com/rlpeck/crdb-sqlc/internal/engine/sqlite"
-	"github.com/rlpeck/crdb-sqlc/internal/sql/ast"
+	"github.com/muxinc/cockroach-sqlc/internal/engine/clickhouse"
+	"github.com/muxinc/cockroach-sqlc/internal/engine/cockroachdb"
+	"github.com/muxinc/cockroach-sqlc/internal/engine/dolphin"
+	"github.com/muxinc/cockroach-sqlc/internal/engine/postgresql"
+	"github.com/muxinc/cockroach-sqlc/internal/engine/sqlite"
+	"github.com/muxinc/cockroach-sqlc/internal/sql/ast"
 )
 
 var parseCmd = &cobra.Command{
