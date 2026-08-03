@@ -83,6 +83,11 @@ func pluginCatalog(c *catalog.Catalog) *plugin.Catalog {
 		for _, t := range s.Tables {
 			var columns []*plugin.Column
 			for _, c := range t.Columns {
+				// Hidden (NOT VISIBLE) columns are left out of the generated table
+				// model so it matches the columns a `SELECT *` actually returns.
+				if c.IsHidden {
+					continue
+				}
 				l := -1
 				if c.Length != nil {
 					l = *c.Length

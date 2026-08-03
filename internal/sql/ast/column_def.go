@@ -12,6 +12,12 @@ type ColumnDef struct {
 	Vals       *List
 	Length     *int
 	PrimaryKey bool
+	// IsHidden is set for columns declared NOT VISIBLE (CockroachDB hidden
+	// columns, e.g. the crdb_region column on a REGIONAL BY ROW table). Hidden
+	// columns are excluded from `SELECT *` / `RETURNING *` expansion and from
+	// generated table models, matching how CockroachDB itself omits them from
+	// star expansion, but remain usable in explicit WHERE/SELECT references.
+	IsHidden bool
 
 	// From pg.ColumnDef
 	Inhcount      int

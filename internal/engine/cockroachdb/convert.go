@@ -406,6 +406,7 @@ func (c *cc) convertCreateTable(n *tree.CreateTable) ast.Node {
 			IsArray:    dims > 0,
 			ArrayDims:  dims,
 			PrimaryKey: col.PrimaryKey.IsPrimaryKey,
+			IsHidden:   col.Hidden,
 		})
 	}
 	return stmt

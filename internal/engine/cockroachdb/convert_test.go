@@ -134,6 +134,34 @@ func TestCreateTable(t *testing.T) {
 	}
 }
 
+func TestHiddenColumn(t *testing.T) {
+	// A column declared NOT VISIBLE (a CockroachDB hidden column, e.g. crdb_region
+	// on a REGIONAL BY ROW table) must carry IsHidden so it can be excluded from
+	// `SELECT *` expansion while remaining a real, filterable column.
+	raw := parseOne(t, "CREATE TABLE t (id INT8 PRIMARY KEY, region STRING NOT VISIBLE, name STRING)")
+	stmt := raw.Stmt.(*ast.CreateTableStmt)
+	if len(stmt.Cols) != 3 {
+		t.Fatalf("expected 3 columns, got %d", len(stmt.Cols))
+	}
+	cases := []struct {
+		name     string
+		isHidden bool
+	}{
+		{"id", false},
+		{"region", true},
+		{"name", false},
+	}
+	for i, want := range cases {
+		col := stmt.Cols[i]
+		if col.Colname != want.name {
+			t.Errorf("col %d name = %q, want %q", i, col.Colname, want.name)
+		}
+		if col.IsHidden != want.isHidden {
+			t.Errorf("col %q IsHidden = %v, want %v", col.Colname, col.IsHidden, want.isHidden)
+		}
+	}
+}
+
 func TestArrayColumn(t *testing.T) {
 	// Array columns must carry IsArray + ArrayDims (read by the catalog) and
 	// ArrayBounds (read by the type-name path) so codegen emits []T, not T.
